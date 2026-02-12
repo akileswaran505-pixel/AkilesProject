@@ -1,0 +1,37 @@
+:root {
+  /* Colors */
+  --primary-color: #1976d2;
+  --primary-hover: #1565c0;
+  --bg-color: #f4f6f8;
+  --text-color: #333;
+  --text-secondary: #666;
+  --border-color: #ddd;
+  --sidebar-bg: #fff;
+  --topbar-bg: #fff;
+  --card-bg: #fff;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --danger-color: #f44336;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Dimensions */
+  --sidebar-width: 240px;
+  --topbar-height: 64px;
+  --border-radius: 8px;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-base: 16px;
+  --font-size-sm: 14px;
+  --font-size-lg: 18px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
